@@ -1,0 +1,8 @@
+{
+  "name": "MNP Management System",
+  "description": "Complete responsive doorstep Mobile Number Portability management solution with interactive location picking, secure OTP staff panel, and root administrative tracking controls.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

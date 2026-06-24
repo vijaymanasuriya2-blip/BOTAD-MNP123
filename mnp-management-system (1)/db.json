@@ -1,0 +1,143 @@
+{
+  "requests": [
+    {
+      "id": "1",
+      "name": "VIJAY",
+      "mobile": "6351695869",
+      "current_sim": "Jio",
+      "port_sim": "Airtel",
+      "recharge_status": "Yes (Needs current scheme)",
+      "latitude": 22.155613712943396,
+      "longitude": 71.65095168354347,
+      "city": "Mumbai Region",
+      "address": "Sector 6, Block 9, Metro Bypass, Coordinates: 22.15561, 71.65095",
+      "state": "Maharashtra",
+      "pincode": "422155",
+      "request_status": "Pending",
+      "assigned_staff": null,
+      "assigned_staff_name": null,
+      "created_at": "2026-06-24T15:42:57.367Z"
+    },
+    {
+      "id": "2",
+      "name": "Aarav Sharma",
+      "mobile": "9876543210",
+      "current_sim": "Vi",
+      "port_sim": "Jio",
+      "recharge_status": "Yes",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "city": "Mumbai",
+      "address": "Bandra West, Mumbai, Maharashtra 400050",
+      "request_status": "Confirmed",
+      "assigned_staff": "staff@gmail.com",
+      "assigned_staff_name": "Rahul Verma",
+      "created_at": "2026-06-24T11:30:33.859Z"
+    },
+    {
+      "id": "3",
+      "name": "Priyanka Patel",
+      "mobile": "9123456789",
+      "current_sim": "Airtel",
+      "port_sim": "Vi",
+      "recharge_status": "No",
+      "latitude": 19.1256,
+      "longitude": 72.8256,
+      "city": "Mumbai",
+      "address": "Andheri West, Mumbai, Maharashtra 400053",
+      "request_status": "Confirmed",
+      "assigned_staff": "staff@gmail.com",
+      "assigned_staff_name": "Rahul Verma",
+      "created_at": "2026-06-24T03:30:33.859Z"
+    },
+    {
+      "id": "4",
+      "name": "Kabir Singh",
+      "mobile": "8887776665",
+      "current_sim": "BSNL",
+      "port_sim": "Airtel",
+      "recharge_status": "Yes",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "city": "Delhi",
+      "address": "Connaught Place, New Delhi, Delhi 110001",
+      "request_status": "Confirmed",
+      "assigned_staff": "staff@gmail.com",
+      "assigned_staff_name": "Rahul Verma",
+      "created_at": "2026-06-23T15:30:33.859Z"
+    }
+  ],
+  "staff": [
+    {
+      "id": "staff-1",
+      "name": "Rahul Verma",
+      "mobile": "9822334455",
+      "gmail": "staff@gmail.com",
+      "verified": true,
+      "active": true,
+      "latitude": 19.0805,
+      "longitude": 72.8825
+    },
+    {
+      "id": "staff-2",
+      "name": "Amit Patel",
+      "mobile": "9811223344",
+      "gmail": "vijaystaff@gmail.com",
+      "verified": true,
+      "active": true,
+      "latitude": 19.13,
+      "longitude": 72.83
+    }
+  ],
+  "operators": [
+    {
+      "id": "op-1",
+      "name": "Jio"
+    },
+    {
+      "id": "op-2",
+      "name": "Airtel"
+    },
+    {
+      "id": "op-3",
+      "name": "Vi"
+    },
+    {
+      "id": "op-4",
+      "name": "BSNL"
+    }
+  ],
+  "adminGmail": "vijaymanasuriya1@gmail.com",
+  "rechargeOptions": [
+    {
+      "id": "ro-1",
+      "label": "Yes (Needs current scheme)",
+      "active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "ro-2",
+      "label": "Yes (Recharge Required)",
+      "active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ro-3",
+      "label": "No Recharge Required",
+      "active": true,
+      "sort_order": 3
+    },
+    {
+      "id": "ro-4",
+      "label": "Already Recharged",
+      "active": true,
+      "sort_order": 4
+    },
+    {
+      "id": "ro-5",
+      "label": "Custom Option",
+      "active": true,
+      "sort_order": 5
+    }
+  ]
+}
